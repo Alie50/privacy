@@ -3,28 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>سياسة الخصوصية — AppRosTrick</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<title>سياسة الخصوصية وأمان البيانات — AppRosTrick</title>
 <style>
   :root{
     --bg:#f1f5f9; --surface:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#64748b;
-    --border:#e2e8f0; --emerald:#10b981; --emerald-dark:#059669;
+    --border:#e2e8f0; --emerald:#10b981; --emerald-dark:#047857; --amber:#b45309;
   }
   *{box-sizing:border-box}
   body{
     margin:0; background:var(--bg); color:var(--ink);
-    font-family:'Cairo',system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
     line-height:1.9; padding:24px 16px 48px;
   }
-  .wrap{max-width:760px;margin:0 auto}
+  .wrap{max-width:800px;margin:0 auto}
   header{text-align:center;margin-bottom:18px}
   .badge{
     display:inline-flex;align-items:center;gap:8px;background:#d1fae5;color:#065f46;
     font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px
   }
-  h1{font-size:28px;font-weight:900;margin:14px 0 6px}
+  h1{font-size:27px;font-weight:900;margin:14px 0 6px}
   .sub{color:var(--muted);font-size:13px;margin:0}
   .card{
     background:var(--card);border:1.5px solid var(--border);border-radius:26px;
@@ -35,79 +32,136 @@
   p,li{font-size:14px;color:#334155;margin:0 0 10px}
   ul{margin:0 0 6px;padding-inline-start:20px}
   li{margin-bottom:6px}
+  strong{color:var(--ink)}
   .ok{color:var(--emerald-dark);font-weight:800}
+  .no{color:#b91c1c;font-weight:800}
   a{color:var(--emerald-dark);font-weight:700;text-decoration:none;border-bottom:1px dashed var(--emerald)}
   .pill{
     display:inline-block;background:var(--surface);border:1.5px solid var(--border);
-    border-radius:14px;padding:10px 14px;font-size:13px;margin:4px 4px 0 0
+    border-radius:14px;padding:9px 13px;font-size:13px;margin:4px 4px 0 0
   }
-  .grid{display:grid;gap:10px}
-  @media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
+  table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:13.5px}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:start;vertical-align:top}
+  th{background:var(--surface);font-weight:800;color:var(--ink);font-size:13px}
+  td:last-child{font-weight:700;white-space:nowrap}
+  .k-yes{color:#b91c1c}
+  .k-no{color:var(--emerald-dark)}
+  .note{background:#fffbeb;border:1.5px solid #fde68a;color:#78350f;border-radius:16px;padding:12px 14px;font-size:13px}
   footer{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}
-  .en{direction:ltr;text-align:left;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}
+  .en{direction:ltr;text-align:left;line-height:1.7;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
   .en h2{justify-content:flex-start}
   .en ul{padding-left:20px;padding-right:0}
+  .en th,.en td{text-align:left}
+  @media(max-width:480px){td:last-child{white-space:normal}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <span class="badge">🔒 سياسة الخصوصية</span>
+    <span class="badge">🔒 سياسة الخصوصية · أمان البيانات</span>
     <h1>AppRosTrick — النقاط والمربعات</h1>
-    <p class="sub">آخر تحديث: 13 ديسمبر 2026 &nbsp;•&nbsp; الإصدار 1.0</p>
+    <p class="sub">آخر تحديث: 13 ديسمبر 2026 &nbsp;•&nbsp; الإصدار 1.1 (versionCode 2) &nbsp;•&nbsp; com.buddyapps.approstrick</p>
   </header>
 
   <main class="card">
-    <h2><span class="ico">📌</span> باختصار</h2>
-    <p>لعبة <strong>AppRosTrick</strong> لعبة ذكاء محلية بالكامل. <span class="ok">لا تجمع أي بيانات شخصية، ولا ترسل شيئًا إلى أي خادم.</span></p>
+    <h2><span class="ico">📌</span> الخلاصة</h2>
+    <p><strong>لا يجمع التطبيق أي بيانات، ولا يشاركها، ولا يرسلها إلى أي خادم.</strong> التطبيق لا يطلب صلاحية الإنترنت في ملفه الأساسي، لذلك لا يستطيع تقنيًا إرسال أي معلومة.</p>
     <span class="pill">بدون حساب</span>
     <span class="pill">بدون إعلانات</span>
     <span class="pill">بدون تحليلات</span>
-    <span class="pill">بدون إذن الإنترنت</span>
-    <span class="pill">بدون مكتبات خارجية</span>
-
-    <h2 style="margin-top:22px"><span class="ico">📱</span> ما الذي يجمعه التطبيق؟</h2>
-    <p>لا شيء. التطبيق لا يطلب أي أذونات حساسة، ولا يطلب صلاحية الاتصال بالإنترنت في الأساس، لذلك لا يمكنه إرسال أو استقبال أي معلومات.</p>
-    <ul>
-      <li>لا يجمع الاسم أو البريد أو رقم الهاتف أو الموقع.</li>
-      <li>لا يستخدم معرّفات إعلانية أو أدوات تتبّع.</li>
-      <li>لا يحتوي على مشتريات داخل التطبيق أو حسابات أو تسجيل دخول.</li>
-    </ul>
-
-    <h2><span class="ico">💾</span> البيانات على جهازك</h2>
-    <p>أسماء اللاعبين والنقاط وإعدادات المباراة تبقى في ذاكرة التطبيق أثناء الاستخدام فقط، وتُفقد عند إغلاقه. لا يكتب التطبيق أي ملفات ولا يحفظ سجلات. الأصوات تُولَّد داخل الجهاز لحظيًا، ولا تُحمَّل من أي مكان.</p>
-
-    <h2><span class="ico">🧒</span> الأطفال</h2>
-    <p>اللعبة مناسبة لجميع الأعمار، ولأنها لا تجمع أي بيانات ولا تعرض إعلانات ولا تتيح تواصلًا بين المستخدمين، فلا توجد مخاطر خصوصية مرتبطة بها.</p>
-
-    <h2><span class="ico">🌐</span> هذا الموقع</h2>
-    <p>هذه الصفحة مستضافة مجانًا على GitHub Pages، وشبكة الاستضافة قد تسجّل عنوان IP وبيانات تقنية أساسية في سجلاتها لأغراض الأمان والتشغيل، وفق سياسة خصوصية GitHub:
-      <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.
-      الصفحة لا تستخدم ملفات تعريف ارتباط (cookies) ولا أدوات تحليل، وتحمّل خط Cairo من Google Fonts فقط.</p>
-
-    <h2><span class="ico">🔗</span> الروابط الخارجية</h2>
-    <p>إذا فتحت رابط سياسة الخصوصية من داخل اللعبة، سيُفتح في متصفح هاتفك، وتنطبق سياسة المتصفح والموقع الذي تزوره.</p>
-
-    <h2><span class="ico">✉️</span> التغييرات والتواصل</h2>
-    <p>قد نُحدّث هذه الصفحة عند إصدارات جديدة، وسيظهر تاريخ التحديث أعلى الصفحة. لأي سؤال أو طلب يتعلق بالخصوصية:
-      <a href="https://github.com/Alie50/AppRosTrick/issues" target="_blank" rel="noopener">صفحة الدعم والمشكلات</a>.</p>
+    <span class="pill">بدون مكتبات SDK خارجية</span>
+    <span class="pill">بدون أي صلاحية</span>
   </main>
 
+  <section class="card">
+    <h2><span class="ico">✅</span> تصريح صريح: هل يوجد في التطبيق؟</h2>
+    <table>
+      <thead>
+        <tr><th>البند</th><th>الحالة في التطبيق</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>مكتبة تحليلات (Analytics)</td><td class="k-no">لا توجد</td></tr>
+        <tr><td>Firebase / Crashlytics / Google Analytics</td><td class="k-no">لا توجد</td></tr>
+        <tr><td>إعلانات (AdMob أو أي شبكة إعلانات)</td><td class="k-no">لا توجد</td></tr>
+        <tr><td>تسجيل دخول أو حساب مستخدم</td><td class="k-no">لا يوجد</td></tr>
+        <tr><td>مكتبة تجمع بيانات (SDK خارجي)</td><td class="k-no">لا توجد</td></tr>
+        <tr><td>معرّفات إعلانية أو Device ID</td><td class="k-no">لا تُستخدم</td></tr>
+        <tr><td>جمع الموقع أو جهات الاتصال أو الصور أو الملفات</td><td class="k-no">لا</td></tr>
+        <tr><td>مشاركة بيانات مع أطراف ثالثة</td><td class="k-no">لا</td></tr>
+        <tr><td>حفظ بيانات على الجهاز أو على خادم</td><td class="k-no">لا (الحالة في الذاكرة فقط)</td></tr>
+        <tr><td>صلاحيات (Permissions) مطلوبة</td><td class="k-no">لا شيء — ولا حتى الإنترنت</td></tr>
+        <tr><td>مشتريات داخل التطبيق</td><td class="k-no">لا توجد</td></tr>
+      </tbody>
+    </table>
+    <div class="note" style="margin-top:12px">
+      <strong>لماذا هذا مطابق للواقع؟</strong> التطبيق مكتوب بلغة Java على إطار أندرويد فقط، بدون Gradle وبدون أي مكتبة خارجية.
+      الملف الوحيد غير البرمجي هو خط Cairo محزوم داخل التطبيق (بترخيص Open Font License)، وهو ملف رسم لا يجمع شيئًا.
+      راجع ملف <code>AndroidManifest.xml</code> في المستودع: لا يحتوي على أي <code>uses-permission</code>.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">🛡️</span> إجابات نموذج «أمان البيانات» في Google Play</h2>
+    <table>
+      <thead><tr><th>السؤال</th><th>الجواب</th></tr></thead>
+      <tbody>
+        <tr><td>هل يجمع التطبيق بيانات مستخدمين أو يشاركها؟</td><td class="k-no">لا</td></tr>
+        <tr><td>أنواع البيانات المطلوب تصريحها</td><td class="k-no">لا شيء</td></tr>
+        <tr><td>هل تُشفَّر البيانات أثناء النقل؟</td><td>لا ينطبق — لا يوجد نقل بيانات</td></tr>
+        <tr><td>هل يمكن للمستخدم طلب حذف بياناته؟</td><td>لا ينطبق — لا تُجمع بيانات</td></tr>
+        <tr><td>هل يحتوي التطبيق على إعلانات؟</td><td class="k-no">لا</td></tr>
+        <tr><td>هل يجمع التطبيق معرّف الإعلانات؟</td><td class="k-no">لا</td></tr>
+        <tr><td>التتبع عبر التطبيقات أو الأطراف الثالثة</td><td class="k-no">لا</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:10px">هذه الإجابات صحيحة للإصدار الحالي. أي إضافة مستقبلية لمكتبة تحليلات أو إعلانات أو تسجيل دخول ستُعلن هنا وفي النموذج قبل نشر التحديث.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">💾</span> البيانات داخل الجهاز</h2>
+    <p>أسماء اللاعبين والنقاط وإعدادات المباراة تبقى في ذاكرة التطبيق أثناء اللعب فقط، وتُفقد عند إغلاقه. لا يكتب التطبيق أي ملفات، ولا يحفظ سجلات، ولا يقرأ ملفات أخرى. الأصوات تُولَّد داخل الجهاز لحظيًا عبر <code>AudioTrack</code>، ولا تُحمَّل من الشبكة.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">🧒</span> الأطفال</h2>
+    <p>اللعبة مناسبة لجميع الأعمار ولا تجمع أي بيانات، ولا تعرض إعلانات، ولا تتيح تواصلًا بين المستخدمين، فلا توجد مخاطر خصوصية مرتبطة بها.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">🌐</span> هذه الصفحة نفسها</h2>
+    <p>الصفحة مستضافة على GitHub Pages، ومزوّد الاستضافة قد يسجّل عنوان IP وبيانات تقنية أساسية في سجلاته لأغراض الأمان والتشغيل، وفق
+      <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">سياسة خصوصية GitHub</a>.
+      الصفحة لا تستخدم ملفات تعريف ارتباط (Cookies)، ولا أدوات تحليل، ولا خطوطًا أو موارد من خوادم خارجية.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">✉️</span> التغييرات والتواصل</h2>
+    <p>أي تغيير في جمع البيانات يُنشر هنا ويُحدَّث تاريخ الصفحة قبل إصدار التطبيق. للأسئلة أو الطلبات:
+      <a href="https://github.com/Alie50/AppRosTrick/issues" target="_blank" rel="noopener">صفحة الدعم والمشكلات</a>.</p>
+  </section>
+
   <section class="card en">
-    <h2><span class="ico">🇬🇧</span> Privacy Policy (English)</h2>
-    <p><strong>AppRosTrick</strong> is a fully offline Dots &amp; Boxes game. It collects no personal data, contains no ads, analytics or third-party SDKs, and does not request the internet permission, so it cannot transmit any information.</p>
-    <ul>
-      <li>No account, no sign-in, no advertising ID.</li>
-      <li>Player names and scores live in memory only and disappear when the app is closed.</li>
-      <li>Sounds are generated on the device; nothing is downloaded.</li>
-      <li>This policy page is hosted on GitHub Pages, whose provider may keep standard access logs (see GitHub's privacy statement). The page uses no cookies.</li>
-    </ul>
-    <p>Questions or requests: <a href="https://github.com/Alie50/AppRosTrick/issues" target="_blank" rel="noopener">open an issue</a>.</p>
-    <p>Last updated: 13 December 2026.</p>
+    <h2>🇬🇧 Privacy Policy &amp; Data Safety (English)</h2>
+    <p><strong>AppRosTrick</strong> is a fully offline Dots &amp; Boxes game written in plain Java against the Android framework only, with no third-party SDKs.</p>
+    <table>
+      <thead><tr><th>Item</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Analytics libraries</td><td>None</td></tr>
+        <tr><td>Ads (AdMob or any network)</td><td>None</td></tr>
+        <tr><td>User login / accounts</td><td>None</td></tr>
+        <tr><td>Third-party data-collecting SDKs</td><td>None</td></tr>
+        <tr><td>Permissions requested</td><td>None (not even internet)</td></tr>
+        <tr><td>Data stored on device or on a server</td><td>None (in-memory only)</td></tr>
+      </tbody>
+    </table>
+    <p>The app declares no <code>uses-permission</code> in its manifest, so it cannot transmit anything. The only non-code asset is the Cairo font bundled inside the APK (Open Font License).</p>
+    <p><strong>Play Console Data safety answers:</strong> does not collect or share data; no ads; no advertising ID; no tracking. All user data is not applicable because no data is collected.</p>
+    <p>This page is served by GitHub Pages, whose provider may keep standard access logs; the page itself sets no cookies and loads no third-party resources.</p>
+    <p>Contact: <a href="https://github.com/Alie50/AppRosTrick/issues" target="_blank" rel="noopener">GitHub issues</a>. Last updated: 13 December 2026.</p>
   </section>
 
   <footer>
-    AppRosTrick · <a href="https://github.com/Alie50/AppRosTrick">github.com/Alie50/AppRosTrick</a>
+    AppRosTrick · <a href="https://github.com/Alie50/AppRosTrick">github.com/Alie50/AppRosTrick</a> · <a href="https://alie50.github.io/privacy/">alie50.github.io/privacy</a>
   </footer>
 </div>
 </body>
